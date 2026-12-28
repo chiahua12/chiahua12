@@ -10,3 +10,7 @@
 ###信箱
 chiahuamei@gmail.com
 -->
+
+### 機器學習課程作品集🤖
+- [期末報告展示網站](https://chiahua12.github.io/Machine-Learning/)
+- [課堂作業與原始程式碼](https://github.com/chiahua12/Machine-Learning)
